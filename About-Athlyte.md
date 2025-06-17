@@ -1,4 +1,4 @@
-
+![](Untitled design.png)
 # What is Athlyte ?
 
 **Athlyte is a SaaS platform that uses generative AI and multiple data sources to create unique, data-rich stories about college athletics.** 
