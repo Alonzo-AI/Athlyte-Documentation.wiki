@@ -1,10 +1,3 @@
-# About Athlyte
-
-Created by: Sakshi Sinha
-Created time: June 17, 2025 11:18 AM
-Status: Not started
-
-![Untitled design.png](Untitled_design.png)
 
 # What is Athlyte ?
 
