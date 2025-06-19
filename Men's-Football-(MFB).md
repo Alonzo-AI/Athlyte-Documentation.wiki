@@ -59,10 +59,11 @@ American football is a team sport where two sides, offense and defense compete t
 
 ### Football Positions:
 
-![Untitled_design](https://github.com/Alonzo-AI/documentation/blob/main/image%201.png6)
-
+![](https://github.com/Alonzo-AI/documentation/blob/main/image.png)
 ## Divisions
-![Untitled_design](https://github.com/Alonzo-AI/documentation/blob/main/image%201.png6)
+
+
+
 - Unlike basketball, Division I in football is further divided into two parts:
     - **FBS (Football Bowl Subdivision):** FBS (Football Bowl Subdivision) is the top level of NCAA Division I college football in the U.S. It features the most competitive programs with larger budgets, more scholarships, and bigger stadiums. FBS teams compete in [bowl games](https://en.wikipedia.org/wiki/Bowl_game) and the College Football Playoff.
     - **FCS (Football Championship Subdivision):** FCS (Football Championship Subdivision) is the second tier of NCAA Division I football, featuring smaller schools with limited athletic budgets. Unlike FBS, it determines its national champion through a 24-team playoff. FCS programs typically have smaller stadiums and fanbases.
