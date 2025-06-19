@@ -60,6 +60,65 @@ American football is a team sport where two sides, offense and defense compete t
 ### Football Positions:
 
 ![](https://github.com/Alonzo-AI/documentation/blob/main/image.png)
+### 🟥 **Offensive Positions (Red - "O")**
+
+These players try to advance the ball and score.
+
+**1. Quarterback (QB)**
+
+- The leader of the offense.
+- Receives the snap from the center and either throws, hands off, or runs the ball.
+
+**2. Running Backs**
+
+- **Fullback (FB)**: Larger and stronger; blocks and runs short-yardage plays.
+- **Halfback (HB) or Tailback**: Faster; primarily runs the ball and catches passes.
+
+**3. Wide Receiver (WR)**
+
+- Lined up near the sideline.
+- Their job is to run routes and catch passes from the QB.
+
+**4. Tight End (TE)**
+
+- Positioned next to the offensive tackle.
+- Blocks like a lineman and can also catch passes.
+
+**5. Offensive Line**
+
+Protects the QB and clears paths for runners.
+
+- **Center**: Snaps the ball to the QB.
+- **Guards (Left & Right)**: Blockers next to the center.
+- **Tackles (Left & Right)**: Outside the guards, also block defenders.
+
+---
+
+### 🟦 **Defensive Positions (Blue - "X")**
+
+These players try to stop the offense from gaining yards or scoring.
+
+**1. Cornerback (CB)**
+
+- Cover the wide receivers.
+- Try to block or intercept passes.
+
+**2. Safety (Free Safety & Strong Safety)**
+
+- Positioned deep in the field.
+- Help defend against long passes and support in stopping runs.
+
+**3. Linebackers**
+
+- **Middle Linebacker (MLB)**: Main tackler; reads the play and reacts quickly.
+- **Outside Linebackers (OLB)**: Support both run defense and pass coverage.
+
+**4. Defensive Line**
+
+- Line up at the front and try to tackle the QB or ball carrier.
+- **Ends (DE)**: Positioned at the edge; pressure the QB or stop outside runs.
+- **Tackles (DT)**: Positioned inside; stop runs and push through the offensive line.
+
 ## Divisions 
 ![](https://github.com/Alonzo-AI/documentation/blob/main/image%201.png)
 
