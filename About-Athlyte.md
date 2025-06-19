@@ -9,7 +9,7 @@ Athlyte addresses key volume and quality constraints inherent to current sports 
 
 For more information visit this page: https://www.athlytesports.com/
 
-# AIMS & PROJECTS:
+# Aims & Projects:
 
 ## Aim:
 
