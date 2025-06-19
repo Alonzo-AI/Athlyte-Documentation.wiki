@@ -1,6 +1,6 @@
 # Context:
 
-Athylte primarily focuses on the most popular games in America **football, men's basketball,**  and **women's basketball.** 
+Athylte primarily focuses on the most popular games in America which is **football, men's basketball,**  and **women's basketball.** 
 
 # Takeaway:
 
