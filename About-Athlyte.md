@@ -20,20 +20,20 @@ For more information visit this page: https://www.athlytesports.com/
 
 - The Record Book is a computer-guided system, supported by human supervision, that adds missing historical data not found in the data provider (Genius), and manages the stat-keeping accordingly.
 
-### Aim:
+## Aim:
 
 - To develop a system that enables fast, accurate, and user-friendly access to sports statistics that functions like a Google-style search engine.
 
-### Project: SEARCH
+## Project: SEARCH
 
 The search project offers to unify disparate strands of data, sanitise and homogenise them, and finally provide a natural language interface for easy access.
 
 The search project enables 
 
-### Aim:
+## Aim:
 
 - The aim is to build a system that automatically generates ready-to-use, engaging snippets from meaningful insights like top scorers, performance trends, team statistics, streaks, trends, etc.
 
-### Project: CONTENT GENERATION
+## Project: CONTENT GENERATION
 
 - Leveraging data to generate meaningful insights, trends, and content for enhanced decision-making and engagement.
