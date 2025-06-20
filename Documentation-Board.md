@@ -7,11 +7,11 @@ Dump all docx ideas here
 
 ## 🧾 SECTION 1: Company Overview
 
-### 1. **About Athlytic (Landing Page)**
+### 1. **About Athlyte (Landing Page)**
 
 Include:
 
-- A brief history and mission statement of Athlytic.
+- A brief history and mission statement of Athlyte.
 - The core value proposition of the company.
 - Key achievements or milestones.
 - Links to key sections (like projects, stakeholders, contact).
@@ -19,7 +19,7 @@ Include:
 
 ---
 
-### 2. **AIMS & Goals**
+### 2. **Aims & Goals**
 
 Include:
 
@@ -30,17 +30,12 @@ Include:
 
 ---
 
-### 3. **Intro to AM Sports**
+### 3. **Intro to Sports**
 
 Split by sport:
 
-- 🏈 **Football**: Explain how Athlytic handles football data (types of data, collection methods, usage).
+- 🏈 **Football**: Explain how Athlyte handles football data (types of data, collection methods, usage).
 - 🏀 **Basketball**: Same for basketball. Mention any unique metrics or analytics specific to the sport.
-
-Also include:
-
-- What is AM Sports? (Assuming "Athlytic Metrics" or similar)
-- Scope of each sport (college level, pro level, etc.)
 
 ---
 
