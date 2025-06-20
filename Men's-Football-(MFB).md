@@ -121,10 +121,3 @@ This glossary explains all common statistical abbreviations used in player and t
 
 [Football Glossary](https://github.com/Alonzo-AI/documentation/blob/main/Football%20Glossary.pdf)
 
-
-## Divisions 
-![](https://github.com/Alonzo-AI/documentation/blob/main/image%201.png)
-
-- Unlike basketball, Division I in football is further divided into two parts:
-    - **FBS (Football Bowl Subdivision):** FBS (Football Bowl Subdivision) is the top level of NCAA Division I college football in the U.S. It features the most competitive programs with larger budgets, more scholarships, and bigger stadiums. FBS teams compete in [bowl games](https://en.wikipedia.org/wiki/Bowl_game) and the College Football Playoff.
-    - **FCS (Football Championship Subdivision):** FCS (Football Championship Subdivision) is the second tier of NCAA Division I football, featuring smaller schools with limited athletic budgets. Unlike FBS, it determines its national champion through a 24-team playoff. FCS programs typically have smaller stadiums and fanbases.
