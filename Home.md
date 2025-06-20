@@ -41,5 +41,5 @@ The search project enables
 - Leveraging data to generate meaningful insights, trends, and content for enhanced decision-making and engagement.
 
 # Introduction
-1. [Intro to American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
-2. Introduction to Sports
+1. [American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
+2. [Sports] ()
