@@ -119,6 +119,12 @@ These players try to stop the offense from gaining yards or scoring.
 - **Ends (DE)**: Positioned at the edge; pressure the QB or stop outside runs.
 - **Tackles (DT)**: Positioned inside; stop runs and push through the offensive line.
 
+## Football Glossary of Statistics
+
+This glossary explains all common statistical abbreviations used in player and team performance table, covering offense, defense, special teams, and overall team stats. 
+
+[Football Glossary.pdf](Football_Glossary.pdf)
+
 ## Divisions 
 ![](https://github.com/Alonzo-AI/documentation/blob/main/image%201.png)
 
