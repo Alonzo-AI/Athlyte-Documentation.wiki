@@ -6,10 +6,6 @@ Athylte primarily focuses on the most popular games in America which is **footba
 
 Basic understanding of the game to help you follow the project more easily.
 
-# Scope:
-
-This document outlines the essential concepts, structure, and terminology of American football required to train LLMs and accurately interpret football-related data.  It will be helpful for data labeling, processing, and the development of ETL pipelines.
-
 # Football
 
 American football is a team sport where two sides, offense and defense compete to gain control of the ball and score points. The goal is to move the ball down the field and score points by reaching the opponent's end zone. Points are scored through touchdowns, field goals, and other plays, with the highest score winning the game.
@@ -123,7 +119,8 @@ These players try to stop the offense from gaining yards or scoring.
 
 This glossary explains all common statistical abbreviations used in player and team performance table, covering offense, defense, special teams, and overall team stats. 
 
-[Football Glossary.pdf](Football_Glossary.pdf)
+!()[https://github.com/Alonzo-AI/documentation/blob/main/Football%20Glossary.pdf]
+
 
 ## Divisions 
 ![](https://github.com/Alonzo-AI/documentation/blob/main/image%201.png)
