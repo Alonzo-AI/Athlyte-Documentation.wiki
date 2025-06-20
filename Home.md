@@ -40,7 +40,7 @@ The search project enables
 
 - Leveraging data to generate meaningful insights, trends, and content for enhanced decision-making and engagement.
 
-# Introductory Reading
-1. Start with an Introduction[Intro to American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
+# Introduction
+1. [Intro to American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
 2. [Documentation Board](https://github.com/Alonzo-AI/documentation/wiki/Documentation-Board)
 3. [About Athlyte](https://github.com/Alonzo-AI/documentation/wiki/About-Athlyte)
