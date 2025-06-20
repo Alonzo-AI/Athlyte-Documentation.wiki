@@ -119,7 +119,7 @@ These players try to stop the offense from gaining yards or scoring.
 
 This glossary explains all common statistical abbreviations used in player and team performance table, covering offense, defense, special teams, and overall team stats. 
 
-!()[https://github.com/Alonzo-AI/documentation/blob/main/Football%20Glossary.pdf]
+[View PDF](https://github.com/Alonzo-AI/documentation/blob/main/Football%20Glossary.pdf)
 
 
 ## Divisions 
