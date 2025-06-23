@@ -9,8 +9,6 @@ Welcome to Athlyte Wiki.
 
 Athlyte addresses key volume and quality constraints inherent to current sports content creation infrastructure, allowing communications professionals to meet the demand of sports fans for high-quality content while creating new, highly marketable digital real estate for advertisers — the primary driver of revenues in college sports systems.
 
-For more information visit this page: https://www.athlytesports.com/
-
 # Aims & Projects:
 
 ## Aim:
@@ -34,6 +32,8 @@ The aim is to build a system that automatically generates ready-to-use, engaging
 
 ### Project: Content Generation
 By combining sports data from Genius Sports with AI tools, Athlyte provides instant game updates, creates ready-to-share visuals, and predicts important upcoming achievements.
+
+For more information visit this page: https://www.athlytesports.com/
 
 # Introduction
 1. [American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
