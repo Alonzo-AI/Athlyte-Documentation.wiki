@@ -21,8 +21,7 @@ To collect historical data that isn’t available from the data provider (Genius
 
 ## Project: Record Book
 
-The Record Book is a computer-guided system, supported by human supervision, that adds missing historical data not found in the data provider (Genius), and manages the stat-keeping accordingly. 
-
+The Record Book is a computer-guided, stat-keeping database project supported by human supervision. It is a collection of all currently available sports statistics retrieved from the data provider (Genius), as well as historical data missing from the provider.
 ## Aim:
 
 To develop a system that enables fast, accurate, and user-friendly access to sports statistics that functions like a Google-style search engine.
