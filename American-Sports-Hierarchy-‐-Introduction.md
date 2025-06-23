@@ -12,7 +12,7 @@ Created time: March 6, 2025 7:35 AM
 
 # Introduction to American College Sports
 
-![Fig : This represents the hierarchy of American sports, with terms in brackets (from Genius) serving as their equivalents in American sports terminology.](https://github.com/Alonzo-AI/documentation/blob/main/image.png)
+![Fig : This represents the hierarchy of American sports, with terms in brackets (from Genius) serving as their equivalents in American sports terminology.](https://github.com/Alonzo-AI/documentation/blob/main/hierarchy.png)
 
 Fig : This represents the hierarchy of American sports, with terms in brackets (from Genius) serving as their equivalents in American sports terminology.
 
