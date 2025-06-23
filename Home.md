@@ -15,30 +15,29 @@ For more information visit this page: https://www.athlytesports.com/
 
 ## Aim:
 
-- To simplify and automate sports data collection by replacing manual methods with a smart digital system that creates accurate, structured records effortlessly.
-- To collect historical data that isn’t available from the data provider (Genius).
+To simplify and automate sports data collection by replacing manual methods with a smart digital system that creates accurate, structured records effortlessly.
+
+To collect historical data that isn’t available from the data provider (Genius).
 
 ## Project: Record Book
 
-- The Record Book is a computer-guided system, supported by human supervision, that adds missing historical data not found in the data provider (Genius), and manages the stat-keeping accordingly.
+The Record Book is a computer-guided system, supported by human supervision, that adds missing historical data not found in the data provider (Genius), and manages the stat-keeping accordingly. 
 
 ## Aim:
 
-- To develop a system that enables fast, accurate, and user-friendly access to sports statistics that functions like a Google-style search engine.
+To develop a system that enables fast, accurate, and user-friendly access to sports statistics that functions like a Google-style search engine.
 
-## Project: Search
+### Project: Search
 
-The search project offers to unify disparate strands of data, sanitise and homogenise them, and finally provide a natural language interface for easy access.
-
-The search project enables 
+This project aggregates, standardizes, and structures sports data from multiple sources into a unified database. Users can search-up detailed statistics like team records, win streaks, and recent victories through a natural language interface with advanced filtering options. The system automatically updates data in real-time following each game.
 
 ## Aim:
 
-- The aim is to build a system that automatically generates ready-to-use, engaging snippets from meaningful insights like top scorers, performance trends, team statistics, streaks, trends, etc.
+The aim is to build a system that automatically generates ready-to-use, engaging snippets from meaningful insights like top scorers, performance trends, team statistics, streaks, trends, etc. 
 
 ## Project: Content Generation
 
-- Leveraging data to generate meaningful insights, trends, and content for enhanced decision-making and engagement.
+By combining sports data from Genius Sports with AI tools, Athlyte provides instant game updates, creates ready-to-share visuals, and predicts important upcoming achievements.
 
 # Introduction
 1. [American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
