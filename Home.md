@@ -40,6 +40,8 @@ For more information visit this page: https://www.athlytesports.com/
 2. [Sports](https://github.com/Alonzo-AI/documentation/wiki/Men's-Football-(MFB))
 
 # Stakeholders & Ecosystem
-![](https://github.com/Alonzo-AI/documentation/blob/main/Stakeholders%20and%20Ecosystem.drawio.png)
+![](https://github.com/Alonzo-AI/documentation/blob/main/Screenshot%202025-06-23%20064347.png)
 This image represents a collaborative ecosystem for Athlyte. 
 
+![](https://github.com/Alonzo-AI/documentation/blob/main/Stakeholders%20and%20Ecosystem.drawio.png)
+The ecosystem 
