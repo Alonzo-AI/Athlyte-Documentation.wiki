@@ -16,8 +16,6 @@ Created time: March 6, 2025 7:35 AM
 
 Fig : This represents the hierarchy of American sports, with terms in brackets (from Genius) serving as their equivalents in American sports terminology.
 
-https://app.diagrams.net/#G1VWmzQBwpghxxKtem9lRj9ZpaZGg5fA4B#%7B%22pageId%22%3A%22Y479pStkiAA219GPw9xE%22%7D
-
 ## Sport (League)
 
 - A sport is translated as a League in Genius sports data.
