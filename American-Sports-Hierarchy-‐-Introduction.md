@@ -111,7 +111,7 @@ A **game** is a single event where two teams compete. A game belongs to a **seas
 
 ## Season (Competition)
 
-![image.png](American%20Sports%20Hierarchy%201aee700e389c804ea71befb8bc0fc558/image%203.png)
+![](https://github.com/Alonzo-AI/documentation/blob/main/image%203.png)
 
 In **organized sports leagues**, a **season** refers to the time of year when official games are played.
 
