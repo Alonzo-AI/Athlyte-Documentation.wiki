@@ -48,6 +48,8 @@ Fig : This represents the hierarchy of American sports, with terms in brackets (
 
 ## Divisions & Conferences
 
+![](https://github.com/Alonzo-AI/documentation/blob/main/divisions.png)
+
 ### What are Divisions and Conferences?
 
 ### **DIVISION:**
