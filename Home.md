@@ -21,11 +21,10 @@ To collect historical data that isn’t available from the data provider (Genius
 ## Project: Record Book
 
 The Record Book is a computer-guided, stat-keeping database project supported by human supervision. It is a collection of all currently available sports statistics retrieved from the data provider (Genius), as well as historical data missing from the provider.
+
 ## Aim:
 
-To develop a system that enables fast, accurate, and user-friendly access to sports statistics that functions like a Google-style search engine.
-
-### Project: Search
+To develop a system that enables fast, accurate, and user-friendly access to sports statistics that functions like a Google-style search engine.## Project: Search
 
 This project aggregates, standardizes, and structures sports data from multiple sources into a unified database. Users can search-up detailed statistics like team records, win streaks, and recent victories through a natural language interface with advanced filtering options. The system automatically updates data in real-time following each game.
 
