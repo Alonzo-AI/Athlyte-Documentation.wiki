@@ -38,3 +38,8 @@ For more information visit this page: https://www.athlytesports.com/
 # Introduction
 1. [American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
 2. [Sports](https://github.com/Alonzo-AI/documentation/wiki/Men's-Football-(MFB))
+
+# Stakeholders & Ecosystem
+![](https://github.com/Alonzo-AI/documentation/blob/main/Stakeholders%20and%20Ecosystem.drawio.png)
+This image represents a collaborative ecosystem for Athlyte. 
+
