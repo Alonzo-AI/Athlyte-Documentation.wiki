@@ -18,7 +18,6 @@ For more information visit this page: https://www.athlytesports.com/
 To simplify and automate sports data collection by replacing manual methods with a smart digital system that creates accurate, structured records effortlessly.
 
 To collect historical data that isn’t available from the data provider (Genius).
-
 ## Project: Record Book
 
 The Record Book is a computer-guided, stat-keeping database project supported by human supervision. It is a collection of all currently available sports statistics retrieved from the data provider (Genius), as well as historical data missing from the provider.
@@ -33,7 +32,6 @@ This project aggregates, standardizes, and structures sports data from multiple 
 ## Aim:
 
 The aim is to build a system that automatically generates ready-to-use, engaging snippets from meaningful insights like top scorers, performance trends, team statistics, streaks, trends, etc. 
-
 ## Project: Content Generation
 
 By combining sports data from Genius Sports with AI tools, Athlyte provides instant game updates, creates ready-to-share visuals, and predicts important upcoming achievements.
