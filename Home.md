@@ -44,7 +44,7 @@ For more information visit this page: https://www.athlytesports.com/
 This image represents a collaborative ecosystem for Athlyte. 
 - **Steering Committee (top left)**: Includes leaders from College Sports Communicators (CSC) who guide strategic decisions.
 - **MMRs and NIL (top center)**: Represents key stakeholders involved in media rights management (MMR) and Name, Image, and Likeness (NIL) rights of athletes.
-- **[Alonzo.ai](http://alonzo.ai/) (middle right)**: Provides comprehensive technology development and AI-driven services.
+- **[Alonzo AI](http://alonzo.ai/) (middle right)**: Provides comprehensive technology development and AI-driven services.
 - **AI/ML Technical Talent (bottom right)**: Represents IIIT Hyderabad, contributing expertise in algorithm development and artificial intelligence.
 - **Data Purchase Agreement (bottom center)**: Genius Sports, partnered with NCAA, provides the critical sports data feeding into Athlyte.
 - **Jaisys (middle left)**: Offers data curation services and has been a partner of Athlyte since 2018, ensuring data accuracy and reliability.
