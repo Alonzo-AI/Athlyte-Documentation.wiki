@@ -49,8 +49,7 @@ This image represents a collaborative stakeholders for Athlyte.
 - **Data Purchase Agreement**: Genius Sports, partnered with NCAA, provides the critical sports data feeding into Athlyte.
 - **Jaisys**: Offers data curation services and has been a partner of Athlyte since 2018, ensuring data accuracy and reliability.
 
-![](https://github.com/Alonzo-AI/documentation/blob/main/scrnli_sfPbuBc51TBNY6.png)
-![](https://github.com/Alonzo-AI/documentation/blob/main/scrnli_fOI5TL4mcT8T3P.png)
+![](https://github.com/Alonzo-AI/documentation/blob/main/scrnli_jB1b9ThWF24QTc.png)
 
 The ecosystem 
 
