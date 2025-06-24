@@ -39,7 +39,7 @@ For more information visit this page: https://www.athlytesports.com/
 1. [American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
 2. [Sports](https://github.com/Alonzo-AI/documentation/wiki/Men's-Football-(MFB))
 
-# Stakeholders & Ecosystem
+# Stakeholders
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Screenshot%202025-06-23%20064347.png)
 This image represents a collaborative stakeholders for Athlyte. 
 - **Steering Committee**: Includes leaders from College Sports Communicators (CSC) who guide strategic decisions.
@@ -49,6 +49,7 @@ This image represents a collaborative stakeholders for Athlyte.
 - **Data Purchase Agreement**: Genius Sports, partnered with NCAA, provides the critical sports data feeding into Athlyte.
 - **Jaisys**: Offers data curation services and has been a partner of Athlyte since 2018, ensuring data accuracy and reliability.
 
+#Ecosystem
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Mermaid%20Chart%20-%20Create%20complex%2C%20visual%20diagrams%20with%20text.%20A%20smarter%20way%20of%20creating%20diagrams.-2025-06-24-063409.png)
 
 The ecosystem 
