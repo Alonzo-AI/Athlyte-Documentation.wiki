@@ -7,7 +7,7 @@ Welcome to Athlyte Wiki.
 
 ### KEY VALUE:
 
-Athlyte addresses key volume and quality constraints inherent to current sports content creation infrastructure, allowing communications professionals to meet the demand of sports fans for high-quality content while creating new, highly marketable digital real estate for advertisers — the primary driver of revenues in college sports systems.
+Athlyte addresses key volume and quality constraints inherent to current sports content creation infrastructure, allowing communications professionals to meet the demand of sports enthusiasts for high-quality content while creating new, highly marketable digital real estate for advertisers — the primary driver of revenues in college sports systems.
 
 # Aims & Projects:
 
