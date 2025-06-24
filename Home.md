@@ -3,7 +3,7 @@ Welcome to Athlyte Wiki.
 ![Untitled_design](https://github.com/user-attachments/assets/6adc596a-2563-498b-b371-a7a9ef1616d6)
 # What is Athlyte ?
 
-**Athlyte is a SaaS platform that uses generative AI and multiple data sources to create unique, data-rich stories about college athletics.** 
+**Athlyte is a platform that uses generative AI and multiple data sources to create unique, data-rich stories about college athletics.** 
 
 ### KEY VALUE:
 
@@ -35,7 +35,7 @@ By combining sports data from Genius Sports with AI tools, Athlyte provides inst
 
 For more information visit this page: https://www.athlytesports.com/
 
-# Introduction
+# Background Reading
 1. [American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
 2. [Sports](https://github.com/Alonzo-AI/documentation/wiki/Men's-Football-(MFB))
 
