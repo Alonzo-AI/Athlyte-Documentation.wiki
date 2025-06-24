@@ -52,3 +52,40 @@ This image represents a collaborative stakeholders for Athlyte.
 # Ecosystem
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Ecosystem.png)
 
+@startuml athlyte
+skinparam linetype ortho
+skinparam backgroundColor #f8f9fa
+skinparam shadowing false
+
+' Define styles
+skinparam rectangle {
+  FontColor black
+  FontSize 12
+  FontName Arial
+  RoundCorner 15
+}
+
+' Nodes with background colors
+rectangle "NCAA" as NCAA #ADD8E6
+rectangle "MMRs" as MMR #FFFF66
+rectangle "NILs" as NIL #FFFF66
+rectangle "Colleges\n(UTSA • Florida State • Arkansas)" as Colleges #FF6961
+rectangle "Athletic Director" as AD #98FB98
+rectangle "Sport" as Sport #98FB98
+rectangle "Coaches" as Coaches #FFD580
+rectangle "Players" as Players #FFD580
+rectangle "Sports Communicator" as SC #FFD580
+
+' Relationships
+NCAA --> MMR
+NCAA --> NIL
+MMR --> Colleges
+NIL --> Colleges
+NCAA --> Colleges
+Colleges --> AD
+Colleges --> Sport
+AD --> Coaches
+Sport --> Players
+Sport --> SC
+@enduml
+
