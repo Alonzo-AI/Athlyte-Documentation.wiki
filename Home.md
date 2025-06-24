@@ -51,5 +51,3 @@ This image represents a collaborative stakeholders for Athlyte.
 
 # Ecosystem
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Ecosystem.png)
-
-![](https://github.com/Alonzo-AI/documentation/blob/main/Stakeholders%20and%20Ecosystem.drawio.svg)
