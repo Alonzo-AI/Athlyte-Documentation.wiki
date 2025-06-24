@@ -52,32 +52,4 @@ This image represents a collaborative stakeholders for Athlyte.
 # Ecosystem
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Ecosystem.png)
 
-```mermaid
-flowchart TD
-  NCAA[NCAA]:::blue
-  MMR[MMRs]:::yellow
-  NIL[NILs]:::yellow
-  COLLEGES["Colleges <br/> (Arkansas, Florida State, UTSA )"]:::red
-  AD[Athletic Director]:::green
-  SPORT[Sport]:::green
-  COACHES[Coaches]:::orange
-  PLAYERS[Players]:::orange
-  SC[Sports Communicator]:::orange
-
-  NCAA --> MMR
-  NCAA --> NIL
-  NCAA --> COLLEGES
-  MMR --> COLLEGES
-  NIL --> COLLEGES
-  COLLEGES --> AD
-  COLLEGES --> SPORT
-  SPORT --> COACHES
-  SPORT --> PLAYERS
-  SPORT --> SC
-
-  classDef blue fill:#ADD8E6,stroke:#000,stroke-width:1px;
-  classDef yellow fill:#FFFF66,stroke:#000,stroke-width:1px;
-  classDef red fill:#FF6961,stroke:#000,stroke-width:1px;
-  classDef green fill:#98FB98,stroke:#000,stroke-width:1px;
-  classDef orange fill:#FFD580,stroke:#000,stroke-width:1px;
-```
+![](https://github.com/Alonzo-AI/documentation/blob/main/Stakeholders%20and%20Ecosystem.drawio.svg)
