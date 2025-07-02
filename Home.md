@@ -50,4 +50,4 @@ This image represents a collaborative stakeholders for Athlyte.
 - **Jaisys**: Offers data curation services and has been a partner of Athlyte since 2018, ensuring data accuracy and reliability.
 
 # Ecosystem
-![](https://github.com/Alonzo-AI/documentation/blob/main/Ecosystem.png)
+![](https://github.com/Alonzo-AI/documentation/blob/main/Stakeholders%20and%20Ecosystem.drawio%20(3).png)
