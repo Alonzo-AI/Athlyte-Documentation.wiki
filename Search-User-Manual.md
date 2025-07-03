@@ -2,9 +2,9 @@
 
 This tool is designed to allow clients to efficiently search for sports data.
 
-# LOGIN MODULE
+## LOGIN MODULE
 
-## LOGIN
+### Login
 
 STEP 1: Enter the Username to the username textfield.
 
@@ -14,7 +14,7 @@ STEP 3: Click on the Login Button
 
 Clicking the Login button will redirect you to the Search Dashboard. Here, you can search for players and teams in both football and basketball.
 
-# SEARCH HOMEPAGE
+## SEARCH HOMEPAGE
 
 ### Search Type Buttons:
 
@@ -36,20 +36,20 @@ Clicking the "Visit Tutorial" icon below the search bar will open a window that 
 
 Once you enter a valid prompt, you will be directed to the Dashboard.
 
-# DASHBOARD
+## DASHBOARD
 
 This page will display comprehensive details about the player(s) or team(s).
 
 On the left side, you will find filters that allow you to refine your results by applying various criteria.
 
-# EXPORT DATA
+## EXPORT DATA
 
-# REPORT AN ISSUE
+## REPORT AN ISSUE
 
 If you encounter a bug while navigating the dashboard, simply click the "Report Issue" button located at the top right.
 
 This will open a window where you can describe the issue, and it will be sent directly to the admin for resolution.
 
-# COMPLETE DEMO 
+## COMPLETE DEMO 
 
 Refer to this video for the complete demo on “Search“
