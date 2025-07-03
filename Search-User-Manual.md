@@ -24,6 +24,8 @@ Player (with a person icon)
 
 Team (with a team icon) 
 
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Type.png)
+
 ### Question Mark Icon:
 
 By clicking the question mark icon next to the search bar, a window will open displaying all available search prompts that can be used as inputs. These prompts will vary with the sport and search type. 
@@ -42,13 +44,20 @@ This page will display comprehensive details about the player(s) or team(s).
 
 On the left side, you will find filters that allow you to refine your results by applying various criteria.
 
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Dashboard.png)
+
 ## EXPORT DATA
+
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Export.png)
+
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Export%20Excel.png)
 
 ## REPORT AN ISSUE
 
 If you encounter a bug while navigating the dashboard, simply click the "Report Issue" button located at the top right.
-
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Report.png)
 This will open a window where you can describe the issue, and it will be sent directly to the admin for resolution.
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Report%20Window.png)
 
 ## COMPLETE DEMO 
 
