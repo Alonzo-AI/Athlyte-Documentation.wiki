@@ -12,6 +12,8 @@ STEP 2: Enter the Password to the password textfield.
 
 STEP 3: Click on the Login Button
 
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Login.png)
+
 Clicking the Login button will redirect you to the Search Dashboard. Here, you can search for players and teams in both football and basketball.
 
 ## SEARCH HOMEPAGE
