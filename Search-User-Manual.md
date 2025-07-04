@@ -1,6 +1,6 @@
 # Getting Started
 
-This tool is designed to allow clients to efficiently search for sports data.
+This tool is designed to search for sports data. Users can access sports statistics, including records, streaks, and the last time a team won, simply by typing in a question. The provided filters offer various options for viewing the information, enhancing the overall user experience.
 
 ## LOGIN MODULE
 
@@ -56,8 +56,10 @@ On the left side, you will find filters that allow you to refine your results by
 
 ## EXPORT DATA
 
+To download the results from the page, simply click on “Export.” 
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Export.png)
 
+Once you do this, the results will be downloaded to your device in Excel format.
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Export%20Excel.png)
 
 ## REPORT AN ISSUE
