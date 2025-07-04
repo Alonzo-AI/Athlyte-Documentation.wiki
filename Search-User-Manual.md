@@ -56,18 +56,23 @@ On the left side, you will find filters that allow you to refine your results by
 
 ## EXPORT DATA
 
-To download the results from the page, simply click on “Export.” 
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Export.png)
 
-Once you do this, the results will be downloaded to your device in Excel format.
+To download the results from the page, simply click on “Export.” 
+
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Export%20Excel.png)
+
+Once you do this, the results will be downloaded to your device in Excel format.
 
 ## REPORT AN ISSUE
 
-If you encounter a bug while navigating the dashboard, simply click the "Report Issue" button located at the top right.
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Report.png)
-This will open a window where you can describe the issue, and it will be sent directly to the admin for resolution.
+
+If you encounter a bug while navigating the dashboard, simply click the "Report Issue" button located at the top right.
+
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Report%20Window.png)
+
+This will open a window where you can describe the issue, and it will be sent directly to the admin for resolution.
 
 ## COMPLETE DEMO 
 
