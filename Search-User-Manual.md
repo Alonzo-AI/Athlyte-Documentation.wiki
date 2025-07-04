@@ -38,9 +38,11 @@ By clicking the question mark icon next to the search bar, a window will open di
 
 ### Visit Tutorial: 
 
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Visit%20Tutorial%20.png)
+
 Clicking the "Visit Tutorial" icon below the search bar will open a window that demonstrates how to use the search feature.
 
-
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Visit%20Tutorial%20Window.png)
 
 Once you enter a valid prompt, you will be directed to the Dashboard.
 
