@@ -30,7 +30,11 @@ Team (with a team icon)
 
 ### Question Mark Icon:
 
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Question%20Mark.png)
+
 By clicking the question mark icon next to the search bar, a window will open displaying all available search prompts that can be used as inputs. These prompts will vary with the sport and search type. 
+
+![](https://github.com/Alonzo-AI/documentation/blob/main/Search%20Question%20Mark%20Window.png)
 
 ### Visit Tutorial: 
 
