@@ -52,7 +52,8 @@ This image represents a collaborative stakeholders for Athlyte.
 # Ecosystem
 ![](https://github.com/Alonzo-AI/documentation/blob/main/scrnli_Q5tA4lw01Q5rb9.png)
 
-Colleges are regarded as the **centre of the ecosystem**, overseen by the NCAA (National Collegiate Athletic Association). Each college features a sports department led by an Athletic Director, who is responsible for managing the entire sports department's operations, including coaches, budgets, facilities, and **team performance**. Also, there is a Sports Information Director responsible for managing media relations, communication, and **content creation based on statistics**. These statistics are provided by Genius, a data provider collaborating with the NCAA to deliver comprehensive sports data. 
+Colleges are regarded as the **centre of the ecosystem**, overseen by the NCAA (National Collegiate Athletic Association). Each college features a sports department led by an Athletic Director, who is responsible for managing the entire sports department's operations, including coaches, budgets, facilities, and **team performance**. 
+Also, there is a Sports Information Director responsible for managing media relations, communication, and **content creation based on statistics**. These statistics are provided by Genius, a data provider collaborating with the NCAA to deliver comprehensive sports data. 
 
 **Content creation is a vital element for colleges aiming to enhance their visibility and promote their teams**. It plays a crucial role in building strong media relationships. The more effectively a college establishes its presence among its audience, the greater the potential for increased revenue.
 
