@@ -56,6 +56,6 @@ Colleges are regarded as the **centre of the ecosystem**, overseen by the NCAA (
 
 Also, there is a Sports Information Director responsible for managing media relations, communication, and **content creation based on statistics**. These statistics are provided by Genius, a data provider collaborating with the NCAA to deliver comprehensive sports data. 
 
-**Content creation is a vital element for colleges aiming to enhance their visibility and promote their teams**. It plays a crucial role in building strong media relationships. The more effectively a college establishes its presence among its audience, the greater the potential for increased revenue.
+**Content creation is a vital element for colleges aiming to enhance their visibility and promote their teams**. It plays a crucial role in building strong media relationships. The more effectively a college establishes its presence among its audience, the greater the potential for increased revenue. To do this, colleges negotiate TV deals and utilize stadium space for advertising. Media Marketing Rights (MMRs) offer colleges opportunities to own the entire media space, encompassing stadium billboards and various advertising avenues. 
 
-To do this, colleges negotiate TV deals and utilize stadium space for advertising. Media Marketing Rights (MMRs) offer colleges opportunities to own the entire media space, encompassing stadium billboards and various advertising avenues. Furthermore, colleges leverage the name, image, and likeness of former players, compensating them for the use of their identity in promotional activities.
+Furthermore, colleges leverage the name, image, and likeness of former players, compensating them for the use of their identity in promotional activities.
