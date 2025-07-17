@@ -54,7 +54,7 @@ This image represents a collaborative stakeholders for Athlyte.
 
 Colleges are regarded as the **centre of the ecosystem**, overseen by the NCAA (National Collegiate Athletic Association). Each college features a sports department led by an Athletic Director, who is responsible for managing the entire sports department's operations, including coaches, budgets, facilities, and **team performance**. 
 
-Also, there is a Sports Information Director responsible for managing media relations, communication, and **content creation based on statistics**. These statistics are provided by Genius, a data provider collaborating with the NCAA to deliver comprehensive sports data. 
+Also, there is a Sports Information Director responsible for managing media relations, communication, and **content creation based on statistics**. These statistics are provided by Genius, a data provider collaborating with the NCAA to deliver comprehensive sports data. This includes all the data ranging from statistics of the game, information regarding the sport, and the player.
 
 **Content creation is a vital element for colleges aiming to enhance their visibility and promote their teams**. It plays a crucial role in building strong media relationships. The more effectively a college establishes its presence among its audience, the greater the potential for increased revenue. To do this, colleges negotiate TV deals and utilize stadium space for advertising. Media Marketing Rights (MMRs) offer colleges opportunities to own the entire media space, encompassing stadium billboards and various advertising avenues. 
 
