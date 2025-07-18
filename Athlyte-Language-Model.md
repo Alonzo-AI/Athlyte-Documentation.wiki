@@ -16,10 +16,6 @@ The common terminologies used are:
 
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Screenshot%202025-07-18%20120646.png)
 
-Game periods come in two types: 
-
-**Regular Periods**, which are the standard duration of play, and **Overtime Periods**, which are played only if the game is tied at the end of regulation to determine a winner. Both period types follow the same established categorization.
-
 * **Play**: In the context of a match, the term refers to specific actions or movements executed by a team. Each move made during the game is identified as a play.
 
 | Men’s Football | Basketball (MBB and WBB) |
@@ -50,6 +46,10 @@ Game periods come in two types:
 * **Season:** A range of months during which games are scheduled. Each sport has its own season. A season is associated with a season year (e.g., "2024 season" or "2024-25 academic season").
 
 * **Career:** Applies only to the player entity type. It represents a player's total performance over their entire playing duration (e.g., "1994 to 1998").
+
+Game periods come in two types: 
+
+**Regular Periods**, which are the standard duration of play, and **Overtime Periods**, which are played only if the game is tied at the end of regulation to determine a winner. Both period types follow the same established categorization.
 
 * **Game Date/Season Year/Career Duration:** Specific dates or years associated with the game, season, or career data.
 
