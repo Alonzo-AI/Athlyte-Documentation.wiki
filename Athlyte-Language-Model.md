@@ -48,7 +48,10 @@ The common terminologies used are:
 
 Game periods come in two types: 
 
-**Regular Periods**, which are the standard duration of play, and **Overtime Periods**, which are played only if the game is tied at the end of regulation to determine a winner. Both period types follow the same established categorization.
+1. **Regular Periods**, which are the standard duration of play.
+2. **Overtime Periods**, which are played only if the game is tied at the end of regulation to determine a winner. 
+
+Both period types follow the same established categorization.
 
 * **Game Date/Season Year/Career Duration:** Specific dates or years associated with the game, season, or career data.
 
