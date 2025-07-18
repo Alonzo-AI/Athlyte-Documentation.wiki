@@ -34,7 +34,6 @@ The common terminologies used are:
   * **Women’s Basketball:** No halves
 
 * **Game:** A complete match. A game also includes period type
-  * **Period Type:** Refers to the division of playing time within a game. Can be either Regular or Overtime.
 
 * **Game Type:** Game type suggests the two main types of competitive games that teams will play over the course of a sports season. Which can either be a Regular Game or Postseason Game. 
 
