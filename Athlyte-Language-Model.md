@@ -19,6 +19,8 @@ The common terminologies used are:
 | Here a play can be when the ball is "snapped" (handed from the center to the quarterback) from the line of scrimmage, or on a kickoff or punt. | Offensive plays include "set plays" like the pick and roll or backdoor cuts, as well as more dynamic “motion offenses”. |
 | A play breaks and new one starts when the ball carrier is tackled, runs out of bounds, an incomplete pass occurs, a score is made, etc. | While less often called "plays," defensive strategies like man-to-man, zone, or press defenses are also pre-planned schemes to prevent the opponent from scoring. |
 
+* **Play**: In the context of a match, the term refers to specific actions or movements executed by a team. Each move made during the game is identified as a play.
+
 * **Quarter**: A quarter of a game refers to one of the four equal segments into which a game is divided. The duration of each quarter can vary depending on the overall length of the game. 
   * **Football:** 4 quarters
   * **Men’s Basketball:** No quarters
