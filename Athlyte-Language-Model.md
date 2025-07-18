@@ -46,7 +46,7 @@ The common terminologies used are:
 
 * **Career:** Applies only to the player entity type. It represents a player's total performance over their entire playing duration (e.g., "1994 to 1998").
 
-Game periods come in two types: 
+**Game periods** come in two types: 
 
 1. **Regular Periods**, which are the standard duration of play.
 2. **Overtime Periods**, which are played only if the game is tied at the end of regulation to determine a winner. 
