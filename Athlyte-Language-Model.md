@@ -17,7 +17,8 @@ The common terminologies used are:
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Screenshot%202025-07-18%20120646.png)
 
 Game periods come in two types: 
- **Regular Periods**, which are the standard duration of play, and **Overtime Periods**, which are played only if the game is tied at the end of regulation to determine a winner. Both period types follow the same established categorization.
+
+**Regular Periods**, which are the standard duration of play, and **Overtime Periods**, which are played only if the game is tied at the end of regulation to determine a winner. Both period types follow the same established categorization.
 
 | Men’s Football | Basketball (MBB and WBB) |
 | --- | --- |
