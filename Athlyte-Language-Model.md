@@ -35,7 +35,6 @@ The common terminologies used are:
 * **Game Type:** Game type suggests the two main types of competitive games that teams will play over the course of a sports season. Which can either be a Regular Game or Postseason Game. 
 
   * **Regular Game:** These are the standard, scheduled games played throughout the primary part of the season.
-
   * **Postseason Game:** These are games played after the regular season concludes.
 
 * **Overtime:** Extra periods played in American sports when a game needs a winner (no draws). Overtime periods can also be divided into quarters (e.g., first overtime quarter).
