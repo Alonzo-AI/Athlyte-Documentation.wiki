@@ -12,7 +12,7 @@ The common terminologies used are:
 
 **Stat Period:** The term refers to a specific duration in which the sport is played. This duration is further categorized into simpler terms:
 
-![](https://github.com/Alonzo-AI/documentation/blob/main/Screenshot%202025-07-18%20115702.png)
+![](https://github.com/Alonzo-AI/documentation/blob/main/Screenshot%202025-07-18%20120646.png)
 
 | Men’s Football | Basketball (MBB and WBB) |
 | --- | --- |
