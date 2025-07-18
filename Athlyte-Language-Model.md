@@ -6,13 +6,18 @@ The common terminologies used are:
 
 **Entity:**
 
-* This is the subject of a story. 
+* This is the subject upon which the stories and queries are based.
 
 * Common entities are player and team, but it can also include a coach, etc.
 
-**Stat Period:** The term refers to a specific duration in which the sport is played. This duration is further categorized into simpler terms:
+**Period Type:** Refers to the division of playing time within a game. Can be either Regular or Overtime.
+
+**Stat Period:** The stat period refers to a specific duration in which the sport is played. This duration is further categorized into simpler terms:
 
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Screenshot%202025-07-18%20120646.png)
+
+Game periods come in two types: **Regular Periods**, which are the standard duration of play, 
+and **Overtime Periods**, which are played only if the game is tied at the end of regulation to determine a winner.
 
 | Men’s Football | Basketball (MBB and WBB) |
 | --- | --- |
