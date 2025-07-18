@@ -53,9 +53,10 @@ The common terminologies used are:
 
 Both period types follow the same established categorization.
 
-* **Game Date/Season Year/Career Duration:** Specific dates or years associated with the game, season, or career data.
+* **Game Date/Season Year/Career Duration:** Specific timeline (dates or years) associated with the game, season, or career data.
 
 * **Post-Season Game:**
+
 
 * **Player-Specific Attributes:**
 
