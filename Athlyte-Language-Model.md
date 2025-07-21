@@ -53,14 +53,14 @@ The common terminologies used are:
 
 Both period types follow the same established categorization.
 
-* **Game Date/Season Year/Career Duration:** Specific timeline (dates or years) associated with the game, season, or career data.
+**Game Date/Season Year/Career Duration:** Specific timeline (dates or years) associated with the game, season, or career data.
 
-* **Post-Season Game:**
+**Post-Season Game:**
 
 The NCAA football (NCAAFB) postseason includes two primary formats: the College Football Playoff (CFP) and the FCS Playoffs. 
 The CFP is a 12-team, single-elimination tournament that determines the national champion among the top teams in the Football Bowl Subdivision (FBS). Meanwhile, the FCS Playoffs are a larger 24-team tournament, also single-elimination, that crowns the champion of the Football Championship Subdivision (FCS). Both formats conclude with a championship game that determines the top team in their respective divisions.
 
-* **Player-Specific Attributes:**
+**Player-Specific Attributes:**
 
 * **Player Position:** Examples include line-backer, running back, quarterback, or kicker in football; also broadly categorised as defensive or offensive players.
 
