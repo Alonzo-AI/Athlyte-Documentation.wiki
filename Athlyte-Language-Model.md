@@ -64,22 +64,20 @@ The CFP is a 12-team, single-elimination tournament that determines the national
 The Football Championship Subdivision (FCS) and the College Football Playoff (CFP) represent two distinct postseason formats in college football, each with unique structures and rules.
 
 * **Tournament Size:**
-> FCS: 24 teams, multiple rounds (First Round, Second Round, Quarterfinals, Semifinals, Championship).
-> CFP: 4 teams (expanding to 12 in 2024), fewer rounds (Quarterfinals, Semifinals, Championship).
+* FCS: 24 teams, multiple rounds (First Round, Second Round, Quarterfinals, Semifinals, Championship).
+* CFP: 4 teams (expanding to 12 in 2024), fewer rounds (Quarterfinals, Semifinals, Championship).
 
 * **Byes:**
-> FCS: Top 8 teams get a bye in the First Round.
-> CFP: Top 4 teams receive a bye in the First Round (starting 2024).
+* FCS: Top 8 teams get a bye in the First Round.
+* CFP: Top 4 teams receive a bye in the First Round (starting 2024).
 
 * **Round Names:**
-> FCS: First Round, Second Round, Quarterfinals, Semifinals, FCS National Championship.
-> CFP: Quarterfinals, Semifinals, CFP National Championship.
+* FCS: First Round, Second Round, Quarterfinals, Semifinals, FCS National Championship.
+* CFP: Quarterfinals, Semifinals, CFP National Championship.
 
 * **Structure:**
-
-***
-FCS: More teams, longer tournament.
-> CFP: Fewer teams, more direct path to the championship.
+* FCS: More teams, longer tournament.
+* CFP: Fewer teams, more direct path to the championship.
 
 **Player-Specific Attributes:**
 
