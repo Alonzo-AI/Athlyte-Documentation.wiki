@@ -76,7 +76,9 @@ The Football Championship Subdivision (FCS) and the College Football Playoff (CF
 > CFP: Quarterfinals, Semifinals, CFP National Championship.
 
 * **Structure:**
-> FCS: More teams, longer tournament.
+
+***
+FCS: More teams, longer tournament.
 > CFP: Fewer teams, more direct path to the championship.
 
 **Player-Specific Attributes:**
