@@ -4,7 +4,7 @@
 
 ## **Basketball Positions**
 
-![alt](MBB Positions.png)
+![alt](https://github.com/Alonzo-AI/documentation/blob/main/MBB%20Positions.png)
 
 | Position  | Description |
 | :---- | :---- |
@@ -58,7 +58,7 @@ Listed below are statistics based on which the NCAA statistics staff awards plaq
 
 ## **Rules & Regulations**
 
-![alt](MBB Dimensions.png)
+![alt](https://github.com/Alonzo-AI/documentation/blob/main/MBB%20Dimensions.png)
 
 ## **First Year of Statistics by Sport**
 
