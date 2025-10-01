@@ -2,6 +2,22 @@
 
 # **About** 
 
+The document details the fundamental components of the sport:
+
+* Court and Positions: It describes the dimensions of a basketball court (94x50 feet) and the roles of the five player positions (Point Guard, Shooting Guard, Small Forward, Power Forward, and Center).
+
+* Key Metrics: It lists the official NCAA statistical categories used for performance evaluation, such as Points Per Game (PTS/G), Assists Per Game (AST/G), and Field Goal Percentage (FG%).
+
+* College Structure: The most significant part is the extensive listing of NCAA men's basketball conferences and their member teams across Division II and the numerous Division III conferences.
+
+# **Purpose** 
+
+This information is crucial for accurately understanding and analyzing the sport:
+
+* Game Analysis: Knowing player positions and primary stats (like a high assist/turnover ratio) allows one to quickly analyze a team's strategy and individual effectiveness.
+
+* Navigating College Athletics: The detailed conference lists are essential for tracking the structure of collegiate competition, identifying local rivals, and understanding the road to the NCAA tournaments in both Division II and Division III.
+
 ## **Basketball Positions**
 
 ![alt](https://github.com/Alonzo-AI/documentation/blob/main/MBB%20Positions.png)
