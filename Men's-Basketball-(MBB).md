@@ -1097,3 +1097,6 @@ The following list contains the major NCAA Division III men's basketball confere
 |  | North Central (MN) |
 |  | Northwestern (MN) |
 |  | UW-Superior |
+
+Resources:  
+[https://basketball.fandom.com/wiki/List\_of\_NCAA\_Division\_I\_Conferences](https://basketball.fandom.com/wiki/List_of_NCAA_Division_I_Conferences)
