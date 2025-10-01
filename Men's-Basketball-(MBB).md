@@ -4,6 +4,8 @@
 
 ## **Basketball Positions**
 
+![alt](MBB Positions.png)
+
 | Position  | Description |
 | :---- | :---- |
 | **Point Guard (PG)** | The player who directs the offense, sets up plays, and creates scoring opportunities for teammates. |
@@ -56,7 +58,7 @@ Listed below are statistics based on which the NCAA statistics staff awards plaq
 
 ## **Rules & Regulations**
 
-![][image2]
+![alt](MBB Dimensions.png)
 
 ## **First Year of Statistics by Sport**
 
