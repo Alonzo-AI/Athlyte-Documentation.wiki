@@ -1,24 +1,22 @@
-# **Context** 
-
 # **About** 
 
 The document details the fundamental components of the sport:
 
-* Court and Positions: It describes the dimensions of a basketball court (94x50 feet) and the roles of the five player positions (Point Guard, Shooting Guard, Small Forward, Power Forward, and Center).
+* **Court and Positions**: It describes the dimensions of a basketball court (94x50 feet) and the roles of the five player positions (Point Guard, Shooting Guard, Small Forward, Power Forward, and Center).
 
-* Key Metrics: It lists the official NCAA statistical categories used for performance evaluation, such as Points Per Game (PTS/G), Assists Per Game (AST/G), and Field Goal Percentage (FG%).
+* **Key Metrics**: It lists the official NCAA statistical categories used for performance evaluation, such as Points Per Game (PTS/G), Assists Per Game (AST/G), and Field Goal Percentage (FG%).
 
-* College Structure: The most significant part is the extensive listing of NCAA men's basketball conferences and their member teams across Division II and the numerous Division III conferences.
+* **College Structure**: The most significant part is the extensive listing of NCAA men's basketball conferences and their member teams across Division II and the numerous Division III conferences.
 
 # **Purpose** 
 
 This information is crucial for accurately understanding and analyzing the sport:
 
-* Game Analysis: Knowing player positions and primary stats (like a high assist/turnover ratio) allows one to quickly analyze a team's strategy and individual effectiveness.
+* **Game Analysis**: Knowing player positions and primary stats (like a high assist/turnover ratio) allows one to quickly analyze a team's strategy and individual effectiveness.
 
-* Navigating College Athletics: The detailed conference lists are essential for tracking the structure of collegiate competition, identifying local rivals, and understanding the road to the NCAA tournaments in both Division II and Division III.
+* **Navigating College Athletics**: The detailed conference lists are essential for tracking the structure of collegiate competition, identifying local rivals, and understanding the road to the NCAA tournaments in both Division II and Division III.
 
-## **Basketball Positions**
+# **Basketball Positions**
 
 ![alt](https://github.com/Alonzo-AI/documentation/blob/main/MBB%20Positions.png)
 
@@ -30,7 +28,7 @@ This information is crucial for accurately understanding and analyzing the sport
 | **Power Forward (PF)** | A player who operates close to the basket. Responsibilities include scoring in the post, setting screens, and rebounding. |
 | **Center (C)** | Key roles are to protect the rim, block shots, and dominate rebounding. |
 
-## **Basketball Statistical Categories**
+# **Basketball Statistical Categories**
 
 Listed below are statistics based on which the NCAA statistics staff awards plaques. 
 
@@ -72,7 +70,7 @@ Listed below are statistics based on which the NCAA statistics staff awards plaq
 | **Assist/Turnover Ratio (AST/TO)** | The ratio of a team's assists to its turnovers. |
 | **Winning Percentage (WIN%)** | The percentage of games a team has won. |
 
-## **Rules & Regulations**
+# **Rules & Regulations**
 
 ![alt](https://github.com/Alonzo-AI/documentation/blob/main/MBB%20Dimensions.png)
 
@@ -85,7 +83,7 @@ Listed below are statistics based on which the NCAA statistics staff awards plaq
 
 * Men’s Basketball falls under the category of **Winter Sports**.
 
-## **Divisions, Conferences & Teams**
+# **Divisions, Conferences & Teams**
 
 ### **Division I**
 
