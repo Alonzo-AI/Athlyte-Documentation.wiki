@@ -4,7 +4,7 @@ The document details the fundamental components of the sport:
 
 * **Court and Positions**: It describes the dimensions of a basketball court (94x50 feet) and the roles of the five player positions (Point Guard, Shooting Guard, Small Forward, Power Forward, and Center).
 
-* **Key Metrics**: It lists the official NCAA statistical categories used for performance evaluation, such as Points Per Game (PTS/G), Assists Per Game (AST/G), and Field Goal Percentage (FG%).
+* **Key Metrics**: It lists the official NCAA statistical categories used for performance evaluation, such as Points Per Game (PTS/G), Assists Per Game (AST/G), Field Goal Percentage (FG%), etc.
 
 * **College Structure**: The most significant part is the extensive listing of NCAA men's basketball conferences and their member teams across Division II and the numerous Division III conferences.
 
