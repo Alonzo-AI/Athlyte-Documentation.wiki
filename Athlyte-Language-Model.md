@@ -71,6 +71,8 @@ A range of months during which games are scheduled. Each sport has its own seaso
 ### Career
 Applies only to the player entity type. It represents a player's total performance over their entire playing duration (e.g., "1994 to 1998").
 
+### Game Periods
+
 **Game periods** come in two types: 
 
 1. **Regular Periods**, which are the standard duration of play.
@@ -78,29 +80,27 @@ Applies only to the player entity type. It represents a player's total performan
 
 Both period types follow the same established categorization.
 
-**Game Date/Season Year/Career Duration:** Specific timeline (dates or years) associated with the game, season, or career data.
+Game Date/Season Year/Career Duration 
+Specific timeline (dates or years) associated with the game, season, or career data.
 
 **Post-Season Game:**
 
 The NCAA football (NCAAFB) postseason includes two primary formats: the College Football Playoff (CFP) and the FCS Playoffs. 
 The CFP is a 12-team, single-elimination tournament that determines the national champion among the top teams in the Football Bowl Subdivision (FBS). Meanwhile, the FCS Playoffs are a larger 24-team tournament, also single-elimination, that crowns the champion of the Football Championship Subdivision (FCS). Both formats conclude with a championship game that determines the top team in their respective divisions.
 
-**Differences between FCS and CFP**
-The Football Championship Subdivision (FCS) and the College Football Playoff (CFP) represent two distinct postseason formats in college football, each with unique structures and rules.
-
-* **Tournament Size:**
+**Tournament Size:**
 * FCS: 24 teams, multiple rounds (First Round, Second Round, Quarterfinals, Semifinals, Championship).
 * CFP: 4 teams (expanding to 12 in 2024), fewer rounds (Quarterfinals, Semifinals, Championship).
 
-* **Byes:**
+**Byes:**
 * FCS: Top 8 teams get a bye in the First Round.
 * CFP: Top 4 teams receive a bye in the First Round (starting 2024).
 
-* **Round Names:**
+**Round Names:**
 * FCS: First Round, Second Round, Quarterfinals, Semifinals, FCS National Championship.
 * CFP: Quarterfinals, Semifinals, CFP National Championship.
 
-* **Structure:**
+**Structure:**
 * FCS: More teams, longer tournament.
 * CFP: Fewer teams, more direct path to the championship.
 
