@@ -106,7 +106,10 @@ The Football Championship Subdivision (FCS) and the College Football Playoff (CF
 
 ## **Player-Specific Attributes:**
 
-* **Player Position:** Examples include line-backer, running back, quarterback, or kicker in football; also broadly categorised as defensive or offensive players.
+### Player Position
+
+* Describes the position of the player on the field. 
+* Examples include line-backer, running back, quarterback, or kicker in football; also broadly categorised as defensive or offensive players.
 
 ### Player Class
 Refers to the academic year of the player.
