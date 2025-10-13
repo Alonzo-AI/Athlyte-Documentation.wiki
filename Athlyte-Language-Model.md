@@ -12,6 +12,18 @@ The common terminologies used are:
 
 **Period Type:** Refers to the division of playing time within a game. Can be either Regular or Overtime.
 
+**Stat Category & Statistics:**
+
+* The Stat Category field refers to the high-level grouping or type of statistical data being measured. In college athletics, these categories organize the raw numbers into meaningful groups.
+
+* The Statistics field refers to the specific, measurable metric within a given category. These are the actual numerical data points recorded during a game.
+
+| Stat Category | Statistics |
+| :--- | :--- |
+| **Passing** | Completed, Attempts, Interceptions, Yards, Touchdowns, Long, Sacks, Sack Yards |
+| **Rushing** | Attempts, Yards, Touchdowns, Long |
+| **Kickoffs** | Total, Yards, Touchbacks, Out of Bounds, Average |
+
 **Stat Period:** The stat period refers to a specific duration in which the sport is played. This duration is further categorized into simpler terms:
 
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Screenshot%202025-07-18%20120646.png)
