@@ -18,6 +18,8 @@ The common terminologies used are:
 
 * The **Statistics** field refers to the specific, measurable metric within a given category. These are the actual numerical data points recorded during a game.
 
+Example: 
+
 | Stat Category | Statistics |
 | :--- | :--- |
 | **Passing** | Completed, Attempts, Interceptions, Yards, Touchdowns, Long, Sacks, Sack Yards |
