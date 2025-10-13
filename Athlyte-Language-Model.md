@@ -14,9 +14,9 @@ The common terminologies used are:
 
 **Stat Category & Statistics:**
 
-* The Stat Category field refers to the high-level grouping or type of statistical data being measured. In college athletics, these categories organize the raw numbers into meaningful groups.
+* The **Stat Category** field refers to the high-level grouping or type of statistical data being measured. In college athletics, these categories organize the raw numbers into meaningful groups.
 
-* The Statistics field refers to the specific, measurable metric within a given category. These are the actual numerical data points recorded during a game.
+* The **Statistics** field refers to the specific, measurable metric within a given category. These are the actual numerical data points recorded during a game.
 
 | Stat Category | Statistics |
 | :--- | :--- |
