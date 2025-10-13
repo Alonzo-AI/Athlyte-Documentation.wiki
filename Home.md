@@ -50,7 +50,7 @@ This image represents a collaborative stakeholders for Athlyte.
 - **Jaisys**: Offers data curation services and has been a partner of Athlyte since 2018, ensuring data accuracy and reliability.
 
 # Ecosystem
-![](https://github.com/Alonzo-AI/Athlyte-Documentation/blob/main/Screenshot%202025-10-13%20175322.png)
+![](https://github.com/Alonzo-AI/Athlyte-Documentation/blob/main/Screenshot%202025-10-13%20180600.png)
 
 Colleges are regarded as the **centre of the ecosystem**, overseen by the NCAA (National Collegiate Athletic Association). Each college features a sports department led by an Athletic Director, who is responsible for managing the entire sports department's operations, including coaches, budgets, facilities, and **team performance**. 
 
