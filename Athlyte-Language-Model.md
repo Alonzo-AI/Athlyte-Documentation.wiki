@@ -108,8 +108,8 @@ The Football Championship Subdivision (FCS) and the College Football Playoff (CF
 
 * **Player Position:** Examples include line-backer, running back, quarterback, or kicker in football; also broadly categorised as defensive or offensive players.
 
-### * **Player Class:** 
-> Refers to the academic year of the player.
+### Player Class
+Refers to the academic year of the player.
 
   * **Freshmen:** First year.
   * **Sophomore:** Second year.
