@@ -88,6 +88,47 @@ Listed below are statistics based on which the NCAA statistics staff recognizes 
 
 ## **Rules & Regulations**
 
+### **Game Structure:**
+
+- **4 Quarters** (15 minutes each in NFL, 12 in college)
+- A **halftime break** after the 2nd quarter
+- **Overtime** is played if the game is tied
+
+### **Team & Roster:**
+
+- Each team has **11 players on the field** at a time
+- But the **total roster** can include:
+    - **100+ players** in college football
+- Players rotate based on roles:
+    - **Offense**: Quarterback, running backs, receivers, linemen, etc.
+    - **Defense**: Linebackers, cornerbacks, safeties, linemen, etc.
+    - **Special Teams**: Kickers, punters, returners, etc.
+
+### **Scoring:**
+
+| Play | Points |
+| --- | --- |
+| Touchdown | 6 |
+| Extra Point (kick) | 1 |
+| Two-Point Conversion | 2 |
+| Field Goal | 3 |
+| Safety | 2 |
+
+### **Common Rules**
+
+- **No forward pass** after the first one on a play
+- **Penalties**: Offside, holding, pass interference, etc.
+- Teams get **3 timeouts per half**
+- **Coaches can challenge** questionable calls
+
+### **Key Terms to Know**
+
+- **Kickoff**: How the game and halves begin
+- **Snap**: The start of a play
+- **Fumble**: When a player loses the ball
+- **Interception**: When defense catches a pass
+- **Touchdown**: Carry or catch the ball into the end zone
+
 ### **First Year of Statistics by Sport**
 
 | Sport | Implementation Year (Division I) | Implementation Year (Division II) | Implementation Year (Division III) |
