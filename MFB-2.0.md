@@ -69,8 +69,6 @@ Listed below are statistics based on which the NCAA statistics staff recognizes 
 | **Forced Fumbles Per Game** | The average number of times a player physically causes an opponent to drop the ball per game. |
 | **Passes Defended Per Game** | The average number of passes a player successfully defends (including interceptions and pass breakups) per game. |
 
-## 
-
 ## **Team Statistics**
 
 | Statistic | Description |
