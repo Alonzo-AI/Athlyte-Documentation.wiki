@@ -1,10 +1,12 @@
 ## **About**
 
-The document details the fundamental components of the sport of Men's Football (Soccer):
+The document details the fundamental components of the sport of Men's Football:
 
-* **Field and Positions**: It describes the standard dimensions of a soccer field (e.g., 100-110 meters in length and 64-75 meters in width) and the roles of the common player positions (Goalkeeper, Defenders, Midfielders, and Forwards).  
-* **Key Metrics**: It lists essential NCAA statistical categories used for performance evaluation, such as Goals Per Game (G/G), Assists Per Game (AST/G), Shots on Goal Percentage (SOG%), and Saves Per Game (SV/G).  
-* **College Structure**: The most significant part is the listing of relevant NCAA men's soccer conferences and their member teams across Division I, Division II, and Division III.
+* **Core Game Mechanics and Positions**: It provides detailed information on the standard field dimensions and the roles of player positions in soccer (Goalkeeper, Defenders, Midfielders, and Forwards).
+
+* **College Structure and Competition**: It lists the relevant NCAA men's soccer conferences and their member teams across Division I, Division II, and Division III, which is crucial for tracking collegiate competition.
+
+* **Key Performance Metrics**: The document outlines essential NCAA statistical categories used for performance evaluation, such as Goals Per Game (G/G), Shots on Goal Percentage (SOG%), and Saves Per Game (SV/G).
 
 ## **Purpose**
 
