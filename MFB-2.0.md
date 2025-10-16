@@ -87,6 +87,12 @@ Listed below are statistics based on which the NCAA statistics staff recognizes 
 | **Turnover Margin Per Game** | The average difference between the number of turnovers created by the team's defense and the number of turnovers committed by the team's offense. |
 | **Sacks Per Game** | The average number of times the defense sacks the opposing quarterback per game. |
 
+### Football Glossary of Statistics
+
+This glossary explains all common statistical abbreviations used in player and team performance table, covering offense, defense, special teams, and overall team stats. 
+
+[Football Glossary](https://github.com/Alonzo-AI/documentation/blob/main/Football%20Glossary.pdf)
+
 ## **Rules & Regulations**
 
 ### **Game Structure:**
