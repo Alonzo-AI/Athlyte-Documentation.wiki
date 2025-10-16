@@ -17,7 +17,7 @@ This information is crucial for accurately understanding and analyzing the sport
 
 ![alt](https://github.com/Alonzo-AI/Athlyte-Documentation/blob/main/image.png)
 
-**Offense Positions**
+### **Offense Positions**
 | Position | Description |
 | :--- | :--- |
 | **Quarterback** | The leader of the offense, responsible for calling plays, throwing passes, and handing off the ball. |
@@ -29,7 +29,7 @@ This information is crucial for accurately understanding and analyzing the sport
 | **Guard (Offense)** | An offensive lineman who blocks defenders to protect the quarterback and open running lanes. |
 | **Center (Offense)** | The offensive lineman who snaps the ball to the quarterback and blocks defenders. |
 
-**Defense Positions**
+### **Defense Positions**
 | Position | Description |
 | :--- | :--- |
 | **Cornerback** | A defensive player who covers wide receivers and tries to prevent them from catching passes, or to intercept passes. |
