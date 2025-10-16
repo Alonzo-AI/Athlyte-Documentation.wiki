@@ -37,7 +37,8 @@ For more information visit this page: https://www.athlytesports.com/
 
 # Background Reading
 1. [American Sports Hierarchy](https://github.com/Alonzo-AI/documentation/wiki/American-Sports-Hierarchy-%E2%80%90-Introduction)
-2. [Sports](https://github.com/Alonzo-AI/documentation/wiki/Men's-Football-(MFB))(https://github.com/Alonzo-AI/Athlyte-Documentation/wiki/Men's-Basketball-(MBB))
+2. [MFB](https://github.com/Alonzo-AI/documentation/wiki/Men's-Football-(MFB))
+3. [MBB](https://github.com/Alonzo-AI/Athlyte-Documentation/wiki/Men's-Basketball-(MBB))
 
 # Stakeholders
 ![](https://github.com/Alonzo-AI/documentation/blob/main/Screenshot%202025-06-23%20064347.png)
