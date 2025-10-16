@@ -13,7 +13,7 @@ This information is crucial for accurately understanding and analyzing the sport
 * **Game Analysis**: Knowing player positions and primary stats (like a high Goal/Shot ratio or low Goals Against Average) allows one to quickly analyze a team's strategy and individual effectiveness.  
 * **Navigating College Athletics**: The detailed conference lists are essential for tracking the structure of collegiate competition, identifying local rivals, and understanding the road to the NCAA tournaments.
 
-## **Football (Soccer) Positions**
+## **Football Positions**
 
 ![alt](https://github.com/Alonzo-AI/Athlyte-Documentation/blob/main/image.png)
 
