@@ -83,6 +83,8 @@ Listed below are statistics based on which the NCAA statistics staff recognizes 
 
 ## **Divisions, Conferences & Teams**
 
+![alt](https://github.com/Alonzo-AI/Athlyte-Documentation/blob/main/image%202.png)
+
 ### **Division I**
 
 | Conference | Teams (Example Members) |
