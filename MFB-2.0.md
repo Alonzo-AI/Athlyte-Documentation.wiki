@@ -117,13 +117,6 @@ Listed below are statistics based on which the NCAA statistics staff recognizes 
 | Field Goal | 3 |
 | Safety | 2 |
 
-### **Common Rules**
-
-- **No forward pass** after the first one on a play
-- **Penalties**: Offside, holding, pass interference, etc.
-- Teams get **3 timeouts per half**
-- **Coaches can challenge** questionable calls
-
 ### **Key Terms to Know**
 
 - **Kickoff**: How the game and halves begin
