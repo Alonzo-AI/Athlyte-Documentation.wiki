@@ -15,6 +15,8 @@ This information is crucial for accurately understanding and analyzing the sport
 
 ## **Football (Soccer) Positions**
 
+![alt](https://github.com/Alonzo-AI/Athlyte-Documentation/blob/main/image.png)
+
 | Position | Abbreviation | Description |
 | :---- | :---- | :---- |
 | **Goalkeeper** | GK | The primary defender whose role is to prevent the opposition from scoring. They are the only player allowed to use their hands within the penalty box. |
