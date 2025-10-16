@@ -111,16 +111,6 @@ Listed below are statistics based on which the NCAA statistics staff awards plaq
 |  | Southern Methodist University (SMU) |
 |  | Temple University |
 |  | University of Texas at San Antonio (UTSA) |
-| **ASUN Conference** |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 | **Atlantic Coast Conference** | Boston College |
 |  | Clemson University |
 |  | Duke University |
