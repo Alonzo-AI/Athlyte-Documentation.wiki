@@ -90,7 +90,7 @@ Listed below are statistics based on which the NCAA statistics staff recognizes 
 
 ### **Game Structure:**
 
-- **4 Quarters** (15 minutes each in NFL, 12 in college)
+- **4 Quarters** (12 minutes each)
 - A **halftime break** after the 2nd quarter
 - **Overtime** is played if the game is tied
 
