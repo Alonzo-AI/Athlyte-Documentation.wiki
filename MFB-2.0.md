@@ -161,7 +161,7 @@ Listed below are statistics based on which the NCAA statistics staff recognizes 
 
 ### **Division III**
 
-| Conference Name (Acronym) | Team (Example Members) |
+| Conference Name | Team (Example Members) |
 | :---- | :---- |
 | **University Athletic Association (UAA)** | University of Chicago, Carnegie Mellon University |
 | **New England Small College Athletic Conference (NESCAC)** | Tufts University, Middlebury College |
