@@ -17,14 +17,27 @@ This information is crucial for accurately understanding and analyzing the sport
 
 ![alt](https://github.com/Alonzo-AI/Athlyte-Documentation/blob/main/image.png)
 
-| Position | Abbreviation | Description |
-| :---- | :---- | :---- |
-| **Goalkeeper** | GK | The primary defender whose role is to prevent the opposition from scoring. They are the only player allowed to use their hands within the penalty box. |
-| **Defender (Center Back)** | CB | Operates centrally, their main goal is to win the ball, tackle opponents, and organize the defense. |
-| **Defender (Fullback/Wing-back)** | FB / WB | Plays on the flanks. Responsible for both defending the wings and contributing to the attack by running the ball up the pitch. |
-| **Midfielder (Central Midfielder)** | CM | Controls the tempo of the game, connecting defense and attack. Requires high stamina and technical passing ability. |
-| **Midfielder (Attacking Midfielder)** | AM | Plays an advanced role, primarily responsible for creating goal-scoring opportunities for the forwards. |
-| **Forward (Striker)** | ST | The player most responsible for scoring goals. Their primary role is finishing attacks and applying pressure on the opponent's defense. |
+**Offense Positions**
+| Position | Description |
+| :--- | :--- |
+| **Quarterback** | The leader of the offense, responsible for calling plays, throwing passes, and handing off the ball. |
+| **Fullback/Running Back** | Primarily blocks for the running back and can also run with the ball or catch passes. |
+| **Halfback/Running Back** | The primary ball carrier, responsible for running the ball and can also catch passes. |
+| **Wide Receiver** | Catches passes thrown by the quarterback. |
+| **Tight End** | A hybrid position that blocks for runs and also catches passes. |
+| **Tackle (Offense)** | An offensive lineman who blocks defenders to protect the quarterback and open running lanes. |
+| **Guard (Offense)** | An offensive lineman who blocks defenders to protect the quarterback and open running lanes. |
+| **Center (Offense)** | The offensive lineman who snaps the ball to the quarterback and blocks defenders. |
+
+**Defense Positions**
+| Position | Description |
+| :--- | :--- |
+| **Cornerback** | A defensive player who covers wide receivers and tries to prevent them from catching passes, or to intercept passes. |
+| **Outside Linebacker** | A defensive player who can rush the passer, cover tight ends or running backs, and defend against the run. |
+| **Middle Linebacker** | The leader of the defense, responsible for calling plays, stopping the run, and covering short passes. |
+| **Safety** | A defensive player who plays deep in the secondary, covering passes, supporting run defense, and making tackles. Can be Free Safety or Strong Safety. |
+| **End (Defense)** | A defensive lineman who rushes the passer and defends against the run. |
+| **Tackle (Defense)** | A defensive lineman who rushes the passer and defends against the run, typically playing on the interior of the defensive line. |
 
 ## **Football Statistical Categories**
 
