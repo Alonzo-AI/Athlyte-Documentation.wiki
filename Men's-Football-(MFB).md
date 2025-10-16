@@ -1,7 +1,3 @@
-# Context
-
-Athylte primarily focuses on the most popular games in America which is **football, men's basketball,**  and **women's basketball.** 
-
 # Takeaway
 
 Basic understanding of the game to help you follow the project more easily.
