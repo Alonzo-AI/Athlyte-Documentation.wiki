@@ -81,12 +81,12 @@ Fig : This represents the hierarchy of American sports, with terms in brackets (
 
 ### MEN’S AND WOMEN’S BASKETBALL
 
-![](https://github.com/Alonzo-AI/documentation/blob/main/divisions.png)
+![](https://github.com/Alonzo-AI/Athlyte-Documentation/blob/main/divisions.png)
 
 
 ### MEN’S FOOTBALL
 
-![](https://github.com/Alonzo-AI/documentation/blob/main/image%202.png)
+![alt](https://github.com/Alonzo-AI/Athlyte-Documentation/blob/main/image%202.png)
 
 - Unlike basketball, Division I in football is further divided into two parts:
     - **FBS (Football Bowl Subdivision):** FBS (Football Bowl Subdivision) is the top level of NCAA Division I college football in the U.S. It features the most competitive programs with larger budgets, more scholarships, and bigger stadiums. FBS teams compete in [bowl games](https://en.wikipedia.org/wiki/Bowl_game) and the College Football Playoff.
